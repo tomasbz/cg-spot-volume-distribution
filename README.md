@@ -1,5 +1,5 @@
 # cg-spot-volume-distribution
-CoinGlass spot volume distribution
+TamperMonkey script for CoinGlass spot volume distribution
 
 URL: /volume/BTC
 
